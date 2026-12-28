@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 296｜Gestural Trace: keeps the photo and leaves its subject as one small semi-abstract gestural trace, using the least information that still makes it recognisable — a single stroke, one block of tone or one stretch of contour carrying the identity, drawn with directional, fast charcoal, ink or graphite marks rather than an outline, with friction, breaks, repeated corrections and uneven edges, allowed to dissolve or go missing between abstraction and likeness — on warm white paper in black and grey ink with one emotional colour from the photo, isolated small, off-centre, suspended or cropped in extreme whitespace, with a tiny archive-number style note in a modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-296 or asks for a gestural charcoal mark, calligraphic semi-abstract symbol or minimal brush-trace logo from a photo.",
-  "short_description": "手势痕迹：把照片主体收成一笔有速度的炭笔或墨迹，停在抽象与可辨认之间",
+  "short_description": "残缺炭墨痕·枯笔飞白·私章底稿：把照片主体收成一笔有速度的炭笔或墨迹，停在抽象与可辨认之间",
   "zh-CN": {
-    "name": "手势痕迹",
+    "name": "残缺炭墨痕·枯笔飞白·私章底稿",
+    "old_name": "手势痕迹",
+    "open": "粗纤维纸摸着发涩。干墨扫上去挂不住，就在纸当中留下几笔断续的印子。",
+    "points": [
+      {
+        "title": "扣环按实，皮带扫成飞白",
+        "text": "卷着的皮带那张，右下角写着「被时间佩戴。」扣环用黑墨按得很实，上层皮带却向右扫成飞白。中段被重笔钉住，散开的飞白一松，整条皮带就分出了轻重。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "借果皮的颜色分前后",
+        "text": "柑橘和削皮器那张，一把黑墨削皮器横架在果子上。橘、黄和深绿从果皮借来，干刷成几道色弧。色弧围出纸白当露出的白瓤，顺带把削皮器和果子的前后隔开了。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "轮廓别画满，让它断几处。枯笔蹭过去，有的地方挂不住墨，眼睛会顺着笔势替它接上。画只鹤试试：脖子一笔下来，中间断开也没事，看的人照样觉得它是完整的。",
+    "trick_prompt": "暖白粗纸，把主体提炼成极简符号并大面积留白；枯墨干擦轮廓，边缘断裂消散；借原图少量色局部扫刷，角落配细字。",
+    "when": "适合轮廓鲜明的单件器物，或肌理扎眼的特写。比如旧皮带、调味瓶、毛呢、锈铁皮。",
     "tagline": "把照片主体收成一笔有速度和方向的炭笔或墨迹痕迹。",
     "look": "原照片保留；主体只留下能被认出的最低信息量，一笔、一块色或一段轮廓就承担全部识别，停在抽象和具象之间。不是精确描边，而是有方向、力度和节奏的炭笔、墨线或石墨痕迹，带摩擦、断裂、重复修正和不均匀边缘，局部可以消散、缺失。暖白纸面上只有黑灰墨色，再加一种来自照片的情绪色。符号很小，孤立在大片空白里，可偏心、悬置或被边缘裁切，旁边一个极短的字像艺术档案编号。",
     "traits": ["手势炭笔", "半抽象", "负空间", "暖白纸面", "单一焦点"],

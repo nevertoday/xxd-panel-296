@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 296"
-  short_description: "手势痕迹：把照片主体收成一笔有速度的炭笔或墨迹，停在抽象与可辨认之间"
+  short_description: "残缺炭墨痕·枯笔飞白·私章底稿：把照片主体收成一笔有速度的炭笔或墨迹，停在抽象与可辨认之间"
   default_prompt: "Use $xxd-panel-296 to turn my photo into Gestural Trace artwork."
