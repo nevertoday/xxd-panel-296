@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 296｜Gestural Trace
+# XXD Panel 296｜Broken Ink Marks · Dry-Brush Strokes · Seal Design Draft
 
 **Leaves the subject of your photo as one charcoal or ink trace with speed and direction.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The coarse-fibred paper feels rough. Dry ink won't stay put when you sweep it across, leaving a few broken marks in the middle of the sheet.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A solid buckle, a belt in dry brush"><br><strong>A solid buckle, a belt in dry brush</strong><br>In the rolled belt image, the lower right corner reads “被时间佩戴。” (Worn by time). The buckle is pressed in with dense, dark ink, while the upper belt sweeps to the right in dry-brush streaks. The heavy stroke pins down the middle; the loose streaks give the whole belt a clear contrast between weight and lightness.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Peel colours separate front from back"><br><strong>Peel colours separate front from back</strong><br>In the citrus and peeler image, a peeler rendered in black ink lies across the fruit. Orange, yellow and deep green are borrowed from the peels and dry-brushed into a few arcs. The arcs frame the white paper to suggest exposed pith, and separate the peeler from the fruit.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Leave gaps in the outline instead of drawing it all the way around. A dry brush skims past; where the ink won't catch, the eye follows the stroke and fills in the missing bits. Try drawing a crane: sketch its neck in one stroke, leaving a gap in the middle. People will still read it as whole.
+
+Copy this line:
+
+> Warm-white coarse paper; reduce the subject to a minimal symbol and leave broad areas blank; use dry-brush strokes of depleted ink for the outline, with broken, fading edges; borrow a little colour from the original photo for a few local brushstrokes; add small lettering in a corner.
+
+**When to use it:** Good for a single object with a clear outline, or a close-up with a striking texture. Try an old leather belt, a condiment bottle, woollen cloth or rusty sheet metal.
+
+**Formerly:** Gestural Trace<br>**Keywords:** Gestural charcoal · Semi-abstract · Negative space · Warm white paper · Single focus
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 296 prompt.
 
-- **What it looks like:** Your photo stays; the subject keeps only the minimum needed to recognise it, so one stroke, one block of tone or one stretch of contour carries everything, poised between abstraction and likeness. It is not a careful outline but charcoal, ink or graphite marks with direction, force and rhythm, showing friction, breaks, repeated corrections and uneven edges, and parts may dissolve or go missing. On warm white paper there is only black and grey, plus one emotional colour from the photo. The symbol is small and isolated in wide whitespace, off-centre, suspended or cropped by the edge, with one very short label like an art-archive number.
-- **Keywords:** Gestural charcoal · Semi-abstract · Negative space · Warm white paper · Single focus
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

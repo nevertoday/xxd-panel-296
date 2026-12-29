@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 296｜Gestural Trace: keeps the photo and leaves its subject as one small semi-abstract gestural trace, using the least information that still makes it recognisable — a single stroke, one block of tone or one stretch of contour carrying the identity, drawn with directional, fast charcoal, ink or graphite marks rather than an outline, with friction, breaks, repeated corrections and uneven edges, allowed to dissolve or go missing between abstraction and likeness — on warm white paper in black and grey ink with one emotional colour from the photo, isolated small, off-centre, suspended or cropped in extreme whitespace, with a tiny archive-number style note in a modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-296 or asks for a gestural charcoal mark, calligraphic semi-abstract symbol or minimal brush-trace logo from a photo.",
+  "skill_description": "XXD Panel 296｜Broken Ink Marks: keeps the photo and leaves its subject as one small semi-abstract gestural trace, using the least information that still makes it recognisable — a single stroke, one block of tone or one stretch of contour carrying the identity, drawn with directional, fast charcoal, ink or graphite marks rather than an outline, with friction, breaks, repeated corrections and uneven edges, allowed to dissolve or go missing between abstraction and likeness — on warm white paper in black and grey ink with one emotional colour from the photo, isolated small, off-centre, suspended or cropped in extreme whitespace, with a tiny archive-number style note in a modern editorial type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-296 or asks for a gestural charcoal mark, calligraphic semi-abstract symbol or minimal brush-trace logo from a photo.",
   "short_description": "残缺炭墨痕·枯笔飞白·私章底稿：把照片主体收成一笔有速度的炭笔或墨迹，停在抽象与可辨认之间",
   "zh-CN": {
     "name": "残缺炭墨痕·枯笔飞白·私章底稿",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Gestural Trace",
+    "name": "Broken Ink Marks · Dry-Brush Strokes · Seal Design Draft",
+    "old_name": "Gestural Trace",
+    "open": "The coarse-fibred paper feels rough. Dry ink won't stay put when you sweep it across, leaving a few broken marks in the middle of the sheet.",
+    "points": [
+      {
+        "title": "A solid buckle, a belt in dry brush",
+        "text": "In the rolled belt image, the lower right corner reads “被时间佩戴。” (Worn by time). The buckle is pressed in with dense, dark ink, while the upper belt sweeps to the right in dry-brush streaks. The heavy stroke pins down the middle; the loose streaks give the whole belt a clear contrast between weight and lightness.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "Peel colours separate front from back",
+        "text": "In the citrus and peeler image, a peeler rendered in black ink lies across the fruit. Orange, yellow and deep green are borrowed from the peels and dry-brushed into a few arcs. The arcs frame the white paper to suggest exposed pith, and separate the peeler from the fruit.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "Leave gaps in the outline instead of drawing it all the way around. A dry brush skims past; where the ink won't catch, the eye follows the stroke and fills in the missing bits. Try drawing a crane: sketch its neck in one stroke, leaving a gap in the middle. People will still read it as whole.",
+    "trick_prompt": "Warm-white coarse paper; reduce the subject to a minimal symbol and leave broad areas blank; use dry-brush strokes of depleted ink for the outline, with broken, fading edges; borrow a little colour from the original photo for a few local brushstrokes; add small lettering in a corner.",
+    "when": "Good for a single object with a clear outline, or a close-up with a striking texture. Try an old leather belt, a condiment bottle, woollen cloth or rusty sheet metal.",
     "tagline": "Leaves the subject of your photo as one charcoal or ink trace with speed and direction.",
     "look": "Your photo stays; the subject keeps only the minimum needed to recognise it, so one stroke, one block of tone or one stretch of contour carries everything, poised between abstraction and likeness. It is not a careful outline but charcoal, ink or graphite marks with direction, force and rhythm, showing friction, breaks, repeated corrections and uneven edges, and parts may dissolve or go missing. On warm white paper there is only black and grey, plus one emotional colour from the photo. The symbol is small and isolated in wide whitespace, off-centre, suspended or cropped by the edge, with one very short label like an art-archive number.",
     "traits": ["Gestural charcoal", "Semi-abstract", "Negative space", "Warm white paper", "Single focus"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "身ぶりの痕跡",
-    "tagline": "写真の主役を、速さと方向をもった木炭や墨のひと筆の痕跡として残します。",
+    "name": "途切れた墨の跡・枯れ筆のかすれ・私印の下絵",
+    "old_name": "身ぶりの痕跡",
+    "open": "繊維の粗い紙は、触るとざらつきます。乾いた墨は紙にうまく乗らず、真ん中に途切れた跡をいくつか残します。",
+    "points": [
+      {
+        "title": "バックルはくっきり、ベルトはかすれて",
+        "text": "巻いたベルトの絵では、右下に「被时间佩戴。」（時に身につけられて）とあります。バックルは墨でしっかり描き、上側のベルトは右へ払って白くかすれさせています。中央を濃い筆で押さえ、散っていくかすれが加わることで、ベルト全体に強弱が生まれています。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "果皮の色で前後を分ける",
+        "text": "柑橘とピーラーの絵では、墨で描いたピーラーが果物の上に横たわっています。橙、黄、深緑を果皮から拾い、ドライブラシで色の弧をいくつか描いています。弧で紙の白を皮の内側の白いわたとして残しながら、ピーラーと果物の前後も分けています。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "輪郭を最後まで描かず、何か所か切ってみます。枯れ筆でこすると、墨が乗らないところができます。目は筆の流れを追って、その切れ目をつないでくれます。鶴を描くなら、首を一筆で引いて途中が切れても大丈夫です。見る人にはちゃんと1羽の鶴に見えます。",
+    "trick_prompt": "暖かみのある白い粗い紙。主役を極限まで単純な記号にまとめ、大きく余白を取る。枯れ筆で輪郭をかすれさせ、縁を途切れさせて消えていくようにする。元の写真にある色を少しだけ借り、部分的に刷毛で掃く。隅に小さな文字を添える。",
+    "when": "輪郭がはっきりした単品の道具や、質感が目を引くクローズアップに向いています。古い革ベルト、調味料の瓶、ツイード、錆びた鉄板などです。",
+    "tagline": "写真の主役を、速さと向きのある木炭や墨のひと筆の跡にまとめます。",
     "look": "元の写真は残し、主役は見分けられる最小限の情報だけにします。ひと筆、ひとかたまりの色、ひと続きの輪郭がすべてを担い、抽象と具象のあいだにとどまります。丁寧な縁取りではなく、方向と力とリズムのある木炭、墨、鉛筆の跡で、擦れ、途切れ、描き直し、不揃いな縁があり、部分的に消えたり欠けたりします。温かな白い紙の上には黒とグレーの墨色だけ、そこに写真から取った感情の色をひとつ加えます。記号は小さく広い余白に孤立し、中心からずれたり、浮いたり、縁で切れたりして、そばにアートアーカイブの番号のような短い文字がひとつ添えられます。",
-    "traits": ["ジェスチャーの木炭", "半抽象", "ネガティブスペース", "温かな白い紙", "ひとつの焦点"],
+    "traits": ["勢いのある木炭", "半抽象", "余白", "暖かみのある白い紙", "ひとつの焦点"],
     "good": [
       "動きや姿勢の強い主役：駆ける馬、飛び込む人、飛び立つ鳥、頭を振る犬",
       "線や流れがはっきりした対象：波、風にしなる木、山の稜線",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "몸짓의 흔적",
-    "tagline": "사진 속 주인공을 속도와 방향이 있는 목탄이나 먹의 한 획 흔적으로 남깁니다.",
+    "name": "끊긴 먹선 · 갈필 비백 · 개인 인장 밑그림",
+    "old_name": "몸짓의 흔적",
+    "open": "결이 거친 종이는 만지면 까슬해요. 마른 먹을 쓸어도 종이에 잘 붙지 않아 한가운데 끊긴 자국 몇 개만 남아요.",
+    "points": [
+      {
+        "title": "버클은 묵직하게, 벨트는 비백으로",
+        "text": "말려 있는 가죽 벨트 그림이에요. 오른쪽 아래에는 '被时间佩戴。'(시간이 몸에 두른 것)라고 적혀 있어요. 버클은 먹을 진하게 눌러 찍고, 위쪽 벨트는 오른쪽으로 쓸어 비백을 냈어요. 가운데는 굵은 먹선으로 눌러 잡고 흩어진 비백을 가볍게 풀어 두니, 벨트 전체에 묵직한 곳과 가벼운 곳이 나뉘어요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "과일 껍질 색으로 앞뒤 나누기",
+        "text": "감귤과 필러 그림에는 먹으로 그린 검은 필러가 과일 위에 가로로 놓여 있어요. 주황색과 노란색, 짙은 초록색은 과일 껍질에서 가져와 드라이 브러시로 몇 개의 색 호를 쓸어 그렸어요. 색 호가 종이의 흰 부분을 둘러싸 드러난 흰 속껍질처럼 보이게 하고, 필러와 과일의 앞뒤도 자연스럽게 나눠 줘요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "윤곽을 꽉 닫지 말고 몇 군데 끊어 두세요. 갈필로 쓸면 먹이 묻지 않는 곳이 생기고, 눈은 붓의 흐름을 따라 그 틈을 이어서 봐요. 학을 한 마리 그려 보세요. 목을 한 번에 그리다가 중간이 끊겨도 괜찮아요. 보는 사람은 그래도 학이 온전하다고 느껴요.",
+    "trick_prompt": "따뜻한 흰색의 거친 종이, 주인공을 최소한의 기호로 단순화하고 넓은 여백을 둠; 마른 먹으로 윤곽을 문질러 그려 가장자리를 끊고 흩어지게 함; 원본 사진의 색을 조금 가져와 부분적으로 쓸어 칠하고, 모서리에 작은 글씨를 배치",
+    "when": "윤곽이 뚜렷한 단일 사물이나 질감이 도드라지는 클로즈업에 잘 맞아요. 오래된 가죽 벨트, 양념병, 모직물, 녹슨 철판 같은 것들이요.",
+    "tagline": "사진 속 주인공을 속도와 방향이 느껴지는 목탄이나 먹의 한 획으로 압축해요.",
     "look": "원본 사진은 남기고, 주인공은 알아볼 수 있는 최소한의 정보만 남깁니다. 한 획, 한 덩어리의 색, 한 줄기 윤곽이 모든 것을 맡아 추상과 구상 사이에 머뭅니다. 정교한 외곽선이 아니라 방향과 힘, 리듬이 있는 목탄, 먹, 흑연 자국이며, 마찰, 끊김, 반복된 수정, 고르지 않은 가장자리가 있고 군데군데 흩어지거나 비기도 합니다. 따뜻한 흰 종이 위에는 검정과 회색 먹빛뿐이고, 사진에서 가져온 감정의 색 하나가 더해집니다. 심벌은 작고 넓은 여백에 홀로 떨어져 있으며, 중심에서 비켜나거나 떠 있거나 가장자리에 잘리기도 하고, 옆에 예술 아카이브 번호 같은 아주 짧은 글자가 붙습니다.",
-    "traits": ["몸짓의 목탄", "반추상", "네거티브 공간", "따뜻한 흰 종이", "하나의 초점"],
+    "traits": ["손으로 그린 듯한 목탄", "반추상", "네거티브 스페이스", "따뜻한 흰색 종이", "하나의 초점"],
     "good": [
       "움직임이나 자세가 강한 주인공: 달리는 말, 다이빙하는 사람, 날아오르는 새, 머리를 터는 개",
       "선이나 흐름이 뚜렷한 대상: 파도, 바람에 휜 나무, 산등성이",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "أثر الإيماءة",
-    "tagline": "يترك العنصر الرئيسي في صورتك أثراً واحداً من الفحم أو الحبر فيه سرعة واتجاه.",
+    "name": "آثار متقطعة من الفحم والحبر · فرشاة شبه جافة · مسودة ختم شخصي",
+    "old_name": "أثر الإيماءة",
+    "open": "الورق ذو الألياف الخشنة محبّب تحت الأصابع. لا يثبت الحبر الجاف عليه، فيترك في وسط الورقة بضع آثار متقطعة.",
+    "points": [
+      {
+        "title": "إبزيم كثيف الحبر، وحزام متقطع الأثر",
+        "text": "في صورة الحزام الملفوف، تظهر في الزاوية اليمنى السفلية عبارة «被时间佩戴。» (ارتداه الزمن). رُسم إبزيم الحزام بحبر أسود كثيف، بينما مُسح الحزام العلوي إلى اليمين بفرشاة شبه جافة. تثبّت الضربة الثقيلة منتصف الحزام، ثم تخفّ آثار الحبر المتناثرة، فيبرز تفاوت الثقل على امتداد الحزام.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "ألوان القشور تفصل بين الأمام والخلف",
+        "text": "في صورة الحمضيات والمقشّرة، تستقر مقشّرة سوداء فوق الثمار عرضاً. استُعير البرتقالي والأصفر والأخضر الداكن من القشور، ثم رُسمت بها أقواس لونية قليلة بفرشاة شبه جافة. تحيط الأقواس ببياض الورق، فيبدو كأنه اللب الأبيض المكشوف، وتفصل أيضاً بين المقشّرة والثمار.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "لا ترسم المحيط كاملاً؛ اترك فيه بضع فجوات. مرّر الفرشاة شبه الجافة، فبعض المواضع لا تحتفظ بالحبر، وتتبع العين اتجاه الضربة فتصل الأجزاء الناقصة. جرّب رسم كركي: ارسم العنق بضربة واحدة، ولا بأس أن تنقطع في المنتصف؛ سيظل الشخص الذي ينظر إليه يراه كاملاً.",
+    "trick_prompt": "ورق خشن بلون أبيض دافئ؛ اختزال العنصر الرئيسي إلى رمز بالغ البساطة مع ترك مساحات بيضاء واسعة؛ رسم المحيط بحبر قليل وفرشاة شبه جافة، مع حواف متقطعة تتلاشى؛ استخدام قليل من ألوان الصورة الأصلية، ومسحها بفرشاة شبه جافة في مواضع محددة؛ إضافة كلمات صغيرة بخط رفيع في الزاوية.",
+    "when": "يناسب غرضاً منفرداً ذا محيط واضح، أو لقطة مقرّبة ذات ملمس بارز. مثل حزام جلد قديم، أو زجاجة توابل، أو قماش جوخي، أو صفيح صدئ.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى أثر واحد بالفحم أو الحبر، فيه سرعة واتجاه.",
     "look": "تبقى صورتك، ولا يبقى من العنصر إلا الحد الأدنى الذي يكفي للتعرف عليه، فتحمل ضربة واحدة أو كتلة لونية واحدة أو امتداد خط واحد كل شيء، معلّقة بين التجريد والشبه. ليس تحديداً دقيقاً، بل آثار فحم أو حبر أو غرافيت لها اتجاه وقوة وإيقاع، فيها احتكاك وانقطاع وتصحيحات متكررة وحواف غير متساوية، وقد يتلاشى بعضها أو يغيب. على ورق أبيض دافئ لا يوجد إلا الأسود والرمادي، مع لون عاطفي واحد من الصورة. الرمز صغير ومعزول وسط فراغ واسع، بعيداً عن المركز أو معلّقاً أو مقصوصاً عند الحافة، ومعه تسمية قصيرة جداً كرقم في أرشيف فني.",
-    "traits": ["فحم إيمائي", "شبه تجريدي", "مساحة سالبة", "ورق أبيض دافئ", "بؤرة واحدة"],
+    "traits": ["فحم بإيماءة سريعة", "شبه تجريدي", "المساحة السلبية", "ورق أبيض دافئ", "نقطة تركيز واحدة"],
     "good": [
       "عناصر ذات حركة أو وضعية قوية: حصان يعدو، غطّاس، طائر يقلع، كلب ينفض رأسه",
       "أشياء لها خط أو انسياب واضح: موجة، شجرة حنتها الريح، خط سلسلة جبلية",
